@@ -2774,5 +2774,13 @@ const movies = [
     synopsis: "Set in a world shaped by caste, violence, and toxic masculinity, two friends grow up inseparable in rural Tamil Nadu. Their lives are transformed by the arrival of Dorothy, a woman whose compassion challenges the world around them.",
     stars: "Karthik Subbaraji, Kirti Suresh, sananth, rishikanth",
     poster: "https://search.brave.com/images?q=dorothy+movie&source=images"
+  },
+  {
+    name: "Scene",
+    genre: "comedy",
+    OTT: "Netflix",
+    synopsis: "Follows an eccentric police officer and his quirky team whose lives take an unexpected turn after they are assigned a new mission.",
+    stars: "Surya, Nazriya, Naslen",
+    poster: "https://cinema.aptrixx.com/posters_original/tt38192494.jpg"
   }
 ];
