@@ -2782,5 +2782,21 @@ const movies = [
     synopsis: "Follows an eccentric police officer and his quirky team whose lives take an unexpected turn after they are assigned a new mission.",
     stars: "Surya, Nazriya, Naslen",
     poster: "https://cinema.aptrixx.com/posters_original/tt38192494.jpg"
-  }
+  },
+  {
+    name: "Nanna Kutty",
+    genre: "drama",
+    OTT: "Prime Video",
+    synopsis: "A father battles through perilous circumstances to protect his daughter, with their deep emotional connection driving the action.",
+    stars: "Vijay Antony, Preeti",
+    poster: "https://cdn.district.in/movies-assets/images/cinema/nana-kutte-ccb50910-e8bf-11f1-a169-9b40ef661ce5.jpg"
+  },
+  {
+    name: "ENE Repeat",
+    genre: "comedy",
+    OTT: "Netflix",
+    synopsis: "Vivek and his friends reunite years after their Goa misadventure for a new journey. As they navigate life challenges, impulsive plans, and unexpected escapades, chaos ensues once again.",
+    stars: "Viswak sen, Abhinav, venkatesh, srinath",
+    poster: "https://m.media-amazon.com/images/M/MV5BZTRjMTc3MGItMDZiNy00OWYwLWJlY2UtNjUzYzVmYzMxNmY1XkEyXkFqcGc@._V1_.jpg"
+  },
 ];
